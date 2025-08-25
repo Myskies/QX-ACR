@@ -1,0 +1,5 @@
+C:\Users\LF\RiderProjects\QX\QX\obj\Debug\QX.csproj.AssemblyReference.cache
+C:\Users\LF\RiderProjects\QX\QX\obj\Debug\QX.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LF\RiderProjects\QX\QX\obj\Debug\QX.AssemblyInfoInputs.cache
+C:\Users\LF\RiderProjects\QX\QX\obj\Debug\QX.AssemblyInfo.cs
+C:\Users\LF\RiderProjects\QX\QX\obj\Debug\QX.csproj.CoreCompileInputs.cache

@@ -1,0 +1,19 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=C_003A_005CUsers_005CLF_005CAppData_005CRoaming_005CXIVLauncherCN_005Caddon_005CHooks_005Cdev_005CDalamud_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=C_003A_005CUsers_005CLF_005CAppData_005CRoaming_005CXIVLauncherCN_005Caddon_005CHooks_005Cdev_005CFFXIVClientStructs_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=C_003A_005CUsers_005CLF_005CAppData_005CRoaming_005CXIVLauncherCN_005Caddon_005CHooks_005Cdev_005CImGui_002ENET_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=D_003A_005CReleaseOutput_005CAEAssistCNVersion_005CAEAssist_005CAEAssist_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=D_003A_005CReleaseOutput_005CAEAssistCNVersion_005CAEAssist_005CSystem_002ECodeDom_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/AddReferences/RecentPaths/=D_003A_005CReleaseOutput_005CAEAssistCNVersion_005CAEAssist_005CSystem_002EManagement_002Edll/@EntryIndexedValue">True</s:Boolean>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Fd_003ASummoner_002Fd_003AOpener_002Ff_003ASummoner_005FOpener1002_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Fd_003ASummoner_002Fd_003AOpener_002Ff_003ASummoner_005FOpener100_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Fd_003ASummoner_002Fd_003AOpener_002Ff_003ASummoner_005FOpener802_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Fd_003ASummoner_002Fd_003AOpener_002Ff_003ASummoner_005FOpener80_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Fd_003ASummoner_002Fd_003ATriggers_002Ff_003ATriggerAction_005FQT_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Fd_003ASummoner_002Ff_003ASummonerRotationEntry_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Fd_003ASummoner_002Ff_003A_53EC_5524Helper_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Ff_003AHelper_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=F8406349_002DBCB4_002D4312_002DAD12_002DFDE948F5479D_002Ff_003ASpellsDefine_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/Environment/AssemblyExplorer/XmlDocument/@EntryValue">&lt;AssemblyExplorer&gt;&#xD;
+  &lt;Assembly Path="D:\ReleaseOutput\AEAssistCNVersion\AEAssist\AEAssist.dll" /&gt;&#xD;
+&lt;/AssemblyExplorer&gt;</s:String></wpf:ResourceDictionary>

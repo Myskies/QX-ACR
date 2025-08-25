@@ -1,0 +1,3 @@
+D:\ReleaseOutput\ACR\QX\QX.dll
+D:\ReleaseOutput\ACR\QX\QX.deps.json
+D:\ReleaseOutput\ACR\QX\QX.pdb

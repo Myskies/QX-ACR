@@ -1,0 +1,12 @@
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\QX.csproj.AssemblyReference.cache
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\QX.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\QX.AssemblyInfoInputs.cache
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\QX.AssemblyInfo.cs
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\QX.csproj.CoreCompileInputs.cache
+D:\ReleaseOutput\ACR\QX\QX.deps.json
+D:\ReleaseOutput\ACR\QX\QX.dll
+D:\ReleaseOutput\ACR\QX\QX.pdb
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\QX.dll
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\refint\QX.dll
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\QX.pdb
+C:\Users\LF\RiderProjects\QX\QX\obj\Release\ref\QX.dll

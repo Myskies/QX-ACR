@@ -1,0 +1,50 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+      <OutputPath>D:\ReleaseOutput\ACR\QX</OutputPath>
+    </PropertyGroup>
+
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+      <OutputPath>D:\ReleaseOutput\ACR\QX\</OutputPath>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <Reference Include="AEAssist">
+        <HintPath>D:\ReleaseOutput\AEAssistCNVersion\AEAssist\AEAssist.dll</HintPath>
+        <Private>False</Private>
+      </Reference>
+      <Reference Include="Dalamud">
+        <HintPath>..\..\..\AppData\Roaming\XIVLauncherCN\addon\Hooks\dev\Dalamud.dll</HintPath>
+        <Private>False</Private>
+      </Reference>
+      <Reference Include="ImGui.NET">
+        <HintPath>..\..\..\AppData\Roaming\XIVLauncherCN\addon\Hooks\dev\ImGui.NET.dll</HintPath>
+        <Private>False</Private>
+      </Reference>
+      <Reference Include="System.CodeDom">
+        <HintPath>D:\ReleaseOutput\AEAssistCNVersion\AEAssist\System.CodeDom.dll</HintPath>
+        <Private>False</Private>
+      </Reference>
+      <Reference Include="System.Management">
+        <HintPath>D:\ReleaseOutput\AEAssistCNVersion\AEAssist\System.Management.dll</HintPath>
+        <Private>False</Private>
+      </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="System.Runtime" Version="4.3.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="辅助\" />
+    </ItemGroup>
+
+</Project>
